@@ -1708,6 +1708,8 @@
 
 ## others 
 
+- [duckdb/dux](https://github.com/duckdb/dux) - Prototype builds of the DUX desktop app and their update feeds
+- [anthropics/rattle](https://github.com/anthropics/rattle) - 
 - [vercel-labs/tui](https://github.com/vercel-labs/tui) - Fast terminal apps in TypeScript, compiled to native
 - [TuringSoftware/Marionette](https://github.com/TuringSoftware/Marionette) - VNC and screen sharing for iOS
 - [onekb/OpenUU](https://github.com/onekb/OpenUU) - 
@@ -1734,7 +1736,6 @@
 - [InsaneArts/scene](https://github.com/InsaneArts/scene) - Native macOS app that gives your desktop, terminals, and editors one theme in one step. Inspired by Omarchy
 - [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) - 给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
-- [huacnlee/noop](https://github.com/huacnlee/noop) - Your own AI team, so your day can be a no-op.
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files yo
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a More Autonomous Agent System
 - [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter
