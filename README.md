@@ -33,6 +33,8 @@
 
 ## C 
 
+- [Cosmo/pectin](https://github.com/Cosmo/pectin) - Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 - [gojue/ecapture](https://github.com/gojue/ecapture) - Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm64 and loong64.
@@ -45,6 +47,7 @@
 
 ## C++ 
 
+- [Cam396/ProjectMalum](https://github.com/Cam396/ProjectMalum) - Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.
 - [onejs/one](https://github.com/onejs/one) - The fastest cross-platform framework: native apps and the web from one binary.
 - [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) - Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
 - [cloudflare/workerd](https://github.com/cloudflare/workerd) - The JavaScript / Wasm runtime that powers Cloudflare Workers
@@ -77,6 +80,7 @@
 
 ## Go 
 
+- [yetone/alma](https://github.com/yetone/alma) - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents' artifacts
 - [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) - 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, 
 - [DataDog/pg-proxy](https://github.com/DataDog/pg-proxy) - Open source repository for the Datadog PostgreSQL connection pooler
@@ -291,7 +295,6 @@
 
 ## HTML 
 
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [alufers/mitmproxy2swagger](https://github.com/alufers/mitmproxy2swagger) - Automagically reverse-engineer REST APIs via capturing traffic
 
 ## Haskell 
@@ -310,6 +313,7 @@
 
 ## JavaScript 
 
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
 - [XiaoDuoYa/openblocks-ui](https://github.com/XiaoDuoYa/openblocks-ui) - Streaming, sandboxed interactive answers for chat applications. Browser extension and developer SDK.
 - [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) - 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes
 - [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community) - Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.
@@ -378,7 +382,7 @@
 
 - [UniXNU/UniXNU](https://github.com/UniXNU/UniXNU) - Run iOS and macOS on non-Apple ARM64 hardware through UEFI.
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.
 - [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
 - [yingang/aposd2e-zh](https://github.com/yingang/aposd2e-zh) - A Philosophy of Software Design, 2nd Edition《软件设计的哲学，第二版》中文翻译
@@ -434,6 +438,7 @@
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
 - [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) - Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, comm
 - [x86sim/x86sim](https://github.com/x86sim/x86sim) - Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by translating it on the fly, with graphics on your GPU.
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [datadog-labs/ephyra](https://github.com/datadog-labs/ephyra) - A property-based testing library for the LLM era
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd) - Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL
 - [slatedb/slatedb](https://github.com/slatedb/slatedb) - A cloud native embedded storage engine built on object storage.
@@ -510,7 +515,7 @@
 - [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) - A scalable, distributed, collaborative, document-graph database, for the realtime web
 - [pola-rs/polars](https://github.com/pola-rs/polars) - Extremely fast Query Engine for DataFrames, written in Rust
 - [kata-containers/kata-containers](https://github.com/kata-containers/kata-containers) - Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload
-- [databendlabs/databend](https://github.com/databendlabs/databend) - Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.
+- [databendlabs/databend](https://github.com/databendlabs/databend) - Data Agent Ready Warehouse : One for  Analytics, Search, Agent.  — rebuilt from scratch. Unified architecture on your S3.
 - [dalance/procs](https://github.com/dalance/procs) - A modern replacement for ps written in Rust
 - [starship/starship](https://github.com/starship/starship) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!
 - [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVMs for serverless computing.
@@ -535,6 +540,7 @@
 
 ## Swift 
 
+- [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) - Run a virtual iPhone on an Apple Silicon Mac.
 - [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 - [duckdb/dux](https://github.com/duckdb/dux) - Prototype builds of the DUX desktop app and their update feeds
 - [TuringSoftware/Marionette](https://github.com/TuringSoftware/Marionette) - VNC and screen sharing for iOS
@@ -573,6 +579,7 @@
 
 ## TypeScript 
 
+- [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui) - Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
 - [plannotator/artifact-server](https://github.com/plannotator/artifact-server) - Open source alternative to Claude artifacts.
 - [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit) - PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.
