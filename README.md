@@ -33,6 +33,7 @@
 
 ## C 
 
+- [openai/openai-live-esp32](https://github.com/openai/openai-live-esp32) - Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.
 - [Cosmo/pectin](https://github.com/Cosmo/pectin) - Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
@@ -47,6 +48,7 @@
 
 ## C++ 
 
+- [rysana-os/ftlc](https://github.com/rysana-os/ftlc) - FTLC is a C and C++ compiler
 - [Cam396/ProjectMalum](https://github.com/Cam396/ProjectMalum) - Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.
 - [onejs/one](https://github.com/onejs/one) - The fastest cross-platform framework: native apps and the web from one binary.
 - [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) - Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
@@ -432,6 +434,8 @@
 
 ## Rust 
 
+- [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+- [jdx/arbitre](https://github.com/jdx/arbitre) - Execute locally, lint, and fix GitHub Actions workflows
 - [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) - OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - [anthropics/rattle](https://github.com/anthropics/rattle) - 
@@ -541,6 +545,7 @@
 
 ## Swift 
 
+- [ashhart/Orbit](https://github.com/ashhart/Orbit) - iOS app for controlling your fleet.
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) - Run a virtual iPhone on an Apple Silicon Mac.
 - [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 - [duckdb/dux](https://github.com/duckdb/dux) - Prototype builds of the DUX desktop app and their update feeds
