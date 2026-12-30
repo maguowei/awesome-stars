@@ -319,6 +319,7 @@
 
 ## ai-agents 
 
+- [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) - Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents' artifacts
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
@@ -356,7 +357,7 @@
 - [shellus/phonelink](https://github.com/shellus/phonelink) - 把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.
 - [aglose/apksim](https://github.com/aglose/apksim) - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
 - [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) - 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, 
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo) - Build cross-platform apps in Go with truly native UI
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) - Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.
@@ -809,7 +810,7 @@
 ## docker 
 
 - [aglose/apksim](https://github.com/aglose/apksim) - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [anchore/syft](https://github.com/anchore/syft) - CLI tool and library for generating a Software Bill of Materials from container images and filesystems
 - [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
 - [dockur/windows](https://github.com/dockur/windows) - Windows inside a Docker container.
@@ -1130,7 +1131,7 @@
 
 ## gui 
 
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 - [longbridge/nsh](https://github.com/longbridge/nsh) - Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
@@ -1191,7 +1192,6 @@
 - [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) - CNCF Jaeger, a Distributed Tracing Platform
 - [google/go-github](https://github.com/google/go-github) - ARCHIVED: Go library for accessing the GitHub v3 API
 - [prometheus/prometheus](https://github.com/prometheus/prometheus) - The Prometheus monitoring system and time series database.
-- [fastlane/fastlane](https://github.com/fastlane/fastlane) - 🚀 The easiest way to automate building and releasing your iOS and Android apps
 - [avelino/awesome-go](https://github.com/avelino/awesome-go) - A curated list of awesome Go frameworks, libraries and software
 - [ipython/ipython](https://github.com/ipython/ipython) - Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc.
 - [grafana/grafana](https://github.com/grafana/grafana) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
@@ -1239,7 +1239,7 @@
 
 ## ios 
 
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens) - Remote desktop for Mac, iPhone and iPad. Open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tail
 - [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo) - Build cross-platform apps in Go with truly native UI
 - [fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS
@@ -1327,7 +1327,7 @@
 ## kubernetes 
 
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents' artifacts
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 - [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - Secure, Fast, and Extensible Sandbox runtime for AI agents.
 - [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) - A Kubernetes web UI that is fully-featured, user-friendly and extensible
@@ -1439,7 +1439,7 @@
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd) - Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens) - Remote desktop for Mac, iPhone and iPad. Open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tail
 - [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo) - Build cross-platform apps in Go with truly native UI
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
@@ -1514,12 +1514,12 @@
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 - [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [Crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot) - The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens) - Remote desktop for Mac, iPhone and iPad. Open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tail
 - [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo) - Build cross-platform apps in Go with truly native UI
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) - Computer use CLI for AI agents
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A native macOS launcher built for productivity. Fast, lightweight, and open source.
@@ -1590,6 +1590,7 @@
 
 ## mcp-server 
 
+- [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) - Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents' artifacts
 - [aglose/apksim](https://github.com/aglose/apksim) - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
@@ -1770,7 +1771,7 @@
 - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) - Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
 - [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
-- [JetSquirrel/nsh-o11y](https://github.com/JetSquirrel/nsh-o11y) - 
+- [NativeShellCloud/nsh-o11y](https://github.com/NativeShellCloud/nsh-o11y) - Observability charts for Native Shell (NSH): time series, logs, trace waterfalls, flame graphs and heatmaps.
 - [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins
 - [yingang/aposd2e-zh](https://github.com/yingang/aposd2e-zh) - A Philosophy of Software Design, 2nd Edition《软件设计的哲学，第二版》中文翻译
 - [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) - Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
@@ -2090,13 +2091,14 @@
 
 ## rust 
 
+- [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) - Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 - [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) - OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - [thinksmart-systems/cadio](https://github.com/thinksmart-systems/cadio) - 3D CAD for people and agents. Model visually or in Rust, verify geometry with the CADIO CLI and review changes in Git. Open-source, pure Rust B-Rep and NURBS kernel.
 - [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) - Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, comm
 - [google/anneal](https://github.com/google/anneal) - Formal verification for Rust programs in Lean 4
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [datadog-labs/ephyra](https://github.com/datadog-labs/ephyra) - A property-based testing library for the LLM era
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd) - Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL
 - [slatedb/slatedb](https://github.com/slatedb/slatedb) - A cloud native embedded storage engine built on object storage.
@@ -2329,7 +2331,7 @@
 
 ## tailwindcss 
 
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 - [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) - A utility-first CSS framework for rapid UI development.
 
@@ -2498,11 +2500,11 @@
 
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
-- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for Rust and native apps: every shadcn component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
+- [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui for native Rust apps, on desktop and mobile: every component, same classes and look, drawn with native views on macOS, iOS, Android, Windows, Linux and the web (NSH)
 - [Crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot) - The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
 - [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo) - Build cross-platform apps in Go with truly native UI
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [SwiftTUI/swift-tui](https://github.com/SwiftTUI/swift-tui) - SwiftUI semantics, drawn in terminal cells — macOS/Linux/Windows/WASI
 - [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
