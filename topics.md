@@ -499,6 +499,7 @@
 
 ## clash 
 
+- [zzzgydi/verge](https://github.com/zzzgydi/verge) - A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.
 - [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) - 🦄 🎃 👻 Surge 规则集(DOMAIN-SET 和 RULE-SET)，适用于 Surge for iOS 和 Surge for Mac 客户端。
 
 ## claude 
@@ -1592,6 +1593,7 @@
 
 ## mcp-server 
 
+- [zzzgydi/verge](https://github.com/zzzgydi/verge) - A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.
 - [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) - Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents' artifacts
 - [aglose/apksim](https://github.com/aglose/apksim) - Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
@@ -2094,6 +2096,7 @@
 
 ## rust 
 
+- [zzzgydi/verge](https://github.com/zzzgydi/verge) - A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.
 - [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) - Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 - [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) - OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
