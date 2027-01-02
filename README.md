@@ -436,6 +436,7 @@
 
 ## Rust 
 
+- [zzzgydi/verge](https://github.com/zzzgydi/verge) - A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.
 - [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner) - Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 - [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [jdx/arbitre](https://github.com/jdx/arbitre) - Execute locally, lint, and fix GitHub Actions workflows
